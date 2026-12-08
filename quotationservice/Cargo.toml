@@ -12,7 +12,7 @@ path = "src/main.rs"
 
 [dependencies]
 bytes = "1.12.1"
-deadpool-postgres = { version = "0.14", features = ["rt_tokio_1"] }
+deadpool-postgres = { version = "0.15", features = ["rt_tokio_1"] }
 metrics = "0.24.6"
 metrics-exporter-prometheus = { version = "0.18.3", default-features = false, features = ["http-listener"] }
 metrics-process = "2.4"
